@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Educational metadata, real implementation code references, presentation scripts,
  * and visitor FAQs for all four stations in the Interactive VR Learning Exhibition.
  */
@@ -60,7 +60,7 @@ export const STATIONS_META = {
         title: 'Four Distinct Station Portals',
         highlightTarget: '#portal-gallery',
         script:
-          'Around the rotunda you can see four glowing portals—each showing a live 3D miniature preview of the station inside: the School Gallery, Solar System Walk, Tinkercad to VR, and the Interaction Zone.',
+          'Around the rotunda you can see four glowing portalsâ€”each showing a live 3D miniature preview of the station inside: the School Gallery, Solar System Walk, Tinkercad to VR, and the Interaction Zone.',
         quick: 'Each archway previews and launches one of our four interactive stations.'
       },
       {
@@ -76,7 +76,7 @@ export const STATIONS_META = {
         title: 'Enter Any Station',
         highlightTarget: '#portal-interaction',
         script:
-          'Let us step through one of the portals—or select a station from the top menu bar—to explore the interactive 3D demonstrations and see the live code behind them.',
+          'Let us step through one of the portalsâ€”or select a station from the top menu barâ€”to explore the interactive 3D demonstrations and see the live code behind them.',
         quick: 'Click any portal or top navigation pill to enter a station.'
       }
     ],
@@ -224,7 +224,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         title: 'Welcome to the Virtual School Gallery',
         highlightTarget: '#gal-welcome-sign',
         script:
-          'Welcome to Station 1: The Virtual School Gallery! Here we demonstrate how standard web technologies—HTML and A-Frame—can turn student artwork into a walkable 3D exhibition.',
+          'Welcome to Station 1: The Virtual School Gallery! Here we demonstrate how standard web technologiesâ€”HTML and A-Frameâ€”can turn student artwork into a walkable 3D exhibition.',
         quick: 'Station 1 turns student art into a walkable 3D museum using HTML and A-Frame.'
       },
       {
@@ -240,7 +240,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         title: 'Live X, Y, Z & Asset Controls',
         highlightTarget: '#gal-xyz-demo',
         script:
-          'Watch this central pedestal. As I adjust the X, Y, and Z sliders in our control panel, the 3D object moves horizontally, vertically, and in depth in real time—showing exactly how 3D coordinates place objects.',
+          'Watch this central pedestal. As I adjust the X, Y, and Z sliders in our control panel, the 3D object moves horizontally, vertically, and in depth in real timeâ€”showing exactly how 3D coordinates place objects.',
         quick: 'Sliders move the demo object along X (sideways), Y (height), and Z (depth).'
       },
       {
@@ -280,7 +280,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         title: 'Answering Visitor Questions',
         highlightTarget: '#gal-xyz-demo',
         script:
-          'Visitors often ask if these units are real meters—yes, in A-Frame 1 unit equals 1 meter! They also ask how images stay sharp, which is handled by <a-assets> preloading and WebGL textures.',
+          'Visitors often ask if these units are real metersâ€”yes, in A-Frame 1 unit equals 1 meter! They also ask how images stay sharp, which is handled by <a-assets> preloading and WebGL textures.',
         quick: '1 A-Frame unit = 1 meter; <a-assets> preloads textures for smooth rendering.'
       },
       {
@@ -356,7 +356,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         id: 'sol-rotation',
         label: '2. 3D Axial Rotation',
         definition: 'Spinning each planet mesh around its own Y-axis every animation frame.',
-        why: 'Planets do not just orbit—they rotate on their axes, creating day and night cycles.',
+        why: 'Planets do not just orbitâ€”they rotate on their axes, creating day and night cycles.',
         whereUsed: 'Every planet runs our custom axial-spin A-Frame component.',
         example: 'Increasing the Rotation Speed multiplier in the sidebar visibly speeds up each planet spin.',
         visitorSummary: 'Each planet spins around its own center just like Earth rotating every 24 hours.',
@@ -373,7 +373,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         definition: 'Placing a planet at distance R on an orbital pivot at (0,0,0) and rotating the pivot.',
         why: 'Rotating a center pivot automatically moves the child planet in a perfect circle around the Sun.',
         whereUsed: 'Each planet has an orbit-pivot entity centered on the Sun.',
-        example: 'Mercury’s pivot spins fast near the Sun, while Neptune’s outer pivot revolves slowly.',
+        example: 'Mercuryâ€™s pivot spins fast near the Sun, while Neptuneâ€™s outer pivot revolves slowly.',
         visitorSummary: 'An invisible arm from the Sun holds each planet and swings it around in a circle.',
         codeLang: 'HTML / JavaScript',
         code: `<a-entity id="orbit-earth" orbit-motion="speed: 14; active: true">
@@ -394,8 +394,8 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
       {
         id: 'sol-scale',
         label: '5. Scale & Real vs Exhibition Mode',
-        definition: 'Multiplying an entity’s X, Y, Z dimensions to enlarge or shrink 3D objects.',
-        why: 'In reality, the Sun is 109× wider than Earth and Neptune is 30 AU away—too vast to see together!',
+        definition: 'Multiplying an entityâ€™s X, Y, Z dimensions to enlarge or shrink 3D objects.',
+        why: 'In reality, the Sun is 109Ã— wider than Earth and Neptune is 30 AU awayâ€”too vast to see together!',
         whereUsed: 'Scale sliders and the "Real vs Simplified Scale" toggle.',
         example: 'Switching between Exhibition Scale and Compressed Astronomical Ratio shows why exhibitions compress distances.',
         visitorSummary: 'We compress huge space distances so visitors can see all 8 planets in one walk.',
@@ -409,7 +409,7 @@ floor.setAttribute('material', 'src: #tex-museum-floor; repeat: 10 10; roughness
         why: 'Distance controls orbital radius and helps visitors compare inner rocky planets with outer gas giants.',
         whereUsed: 'Orbital Distance slider and glowing circular <a-ring> orbit tracks.',
         example: 'Moving the Orbital Distance slider pushes the selected planet outward and updates its orbit ring.',
-        visitorSummary: 'Changing a planet’s X distance from the Sun expands or shrinks its entire orbit.',
+        visitorSummary: 'Changing a planetâ€™s X distance from the Sun expands or shrinks its entire orbit.',
         codeLang: 'JavaScript',
         code: `planetGroup.setAttribute('position', { x: newRadius, y: 0, z: 0 });
 orbitTrack.setAttribute('radius-inner', newRadius - 0.04);
@@ -433,7 +433,7 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
         definition: 'Using JS event listeners and a safe declarative A-Frame parser to update planet attributes live.',
         why: 'Editing real markup lets students test radius, colour, orbital distance, and animations without reloading.',
         whereUsed: 'Pause/Resume, speed controls, sliders, and the Editable Live Planet Code panel.',
-        example: 'Change color="#ef4444" or radius="0.8" in Earth’s code and click Apply Code to watch Earth update live.',
+        example: 'Change color="#ef4444" or radius="0.8" in Earthâ€™s code and click Apply Code to watch Earth update live.',
         visitorSummary: 'JavaScript connects sliders and live A-Frame markup directly to the 3D planets.',
         codeLang: 'HTML / A-Frame',
         code: `<a-entity id="orbit-earth" orbit-motion="speed: 16.0; active: true">
@@ -457,15 +457,15 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
         title: 'The Sun & Eight Orbiting Worlds',
         highlightTarget: '#planet-wrap-saturn',
         script:
-          'In front of you is our glowing central Sun surrounded by Mercury, Venus, Earth, Mars, Jupiter, ringed Saturn, Uranus, and Neptune—all spinning on their axes and revolving along glowing orbital paths.',
-        quick: 'All 8 planets with distinct colours, Saturn’s rings, stars, and orbit paths.'
+          'In front of you is our glowing central Sun surrounded by Mercury, Venus, Earth, Mars, Jupiter, ringed Saturn, Uranus, and Neptuneâ€”all spinning on their axes and revolving along glowing orbital paths.',
+        quick: 'All 8 planets with distinct colours, Saturnâ€™s rings, stars, and orbit paths.'
       },
       {
         phase: '3. How the Demonstration Works',
         title: 'Pivot-Based Orbital Math',
         highlightTarget: '#planet-wrap-earth',
         script:
-          'Instead of calculating sines and cosines for every planet manually, each planet sits inside an invisible pivot entity at the Sun’s center. Rotating the pivot sweeps the planet smoothly around its orbit.',
+          'Instead of calculating sines and cosines for every planet manually, each planet sits inside an invisible pivot entity at the Sunâ€™s center. Rotating the pivot sweeps the planet smoothly around its orbit.',
         quick: 'An invisible pivot entity at the Sun rotates each planet around a circular path.'
       },
       {
@@ -489,7 +489,7 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
         title: 'Speed Controls, Scale Lab & Live Code',
         highlightTarget: '#planet-wrap-mars',
         script:
-          'Watch what happens when I click Pause, increase speed, drag Earth’s Scale slider, or edit Earth’s colour and radius directly in the Editable Live Code box and press Apply Code—the 3D planet updates instantaneously without reloading!',
+          'Watch what happens when I click Pause, increase speed, drag Earthâ€™s Scale slider, or edit Earthâ€™s colour and radius directly in the Editable Live Code box and press Apply Codeâ€”the 3D planet updates instantaneously without reloading!',
         quick: 'Test Pause/Resume, Scale sliders, and edit planet A-Frame markup live.'
       },
       {
@@ -505,7 +505,7 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
         title: 'Answering Visitor Questions',
         highlightTarget: '#planet-wrap-saturn',
         script:
-          'Visitors often click planets to read their diameter and distance from the Sun, and ask how Saturn’s rings stay tilted—we simply apply rotation="-70 15 0" to the <a-ring> child entity.',
+          'Visitors often click planets to read their diameter and distance from the Sun, and ask how Saturnâ€™s rings stay tiltedâ€”we simply apply rotation="-70 15 0" to the <a-ring> child entity.',
         quick: 'Click any planet for astronomical facts; rings use a tilted <a-ring> child.'
       },
       {
@@ -524,15 +524,15 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
       },
       {
         q: 'Why are the planet sizes and distances not to real-world scale?',
-        a: 'At true scale, Jupiter is 11x wider than Earth, the Sun is 109x wider, and Neptune is 30 times farther than Earth—making planets microscopic specks in a walkable room. Our toggle lets you compare both.'
+        a: 'At true scale, Jupiter is 11x wider than Earth, the Sun is 109x wider, and Neptune is 30 times farther than Earthâ€”making planets microscopic specks in a walkable room. Our toggle lets you compare both.'
       },
       {
-        q: 'How are Saturn’s rings created?',
-        a: 'Saturn’s rings use an A-Frame <a-ring> primitive with radius-inner, radius-outer, double-sided material, and a tilted rotation attached as a child of Saturn.'
+        q: 'How are Saturnâ€™s rings created?',
+        a: 'Saturnâ€™s rings use an A-Frame <a-ring> primitive with radius-inner, radius-outer, double-sided material, and a tilted rotation attached as a child of Saturn.'
       },
       {
         q: 'How do Pause and Speed +/- buttons control all 8 planets at once?',
-        a: 'Our custom orbit-motion and axial-spin components read a shared simulation multiplier and paused flag on every frame inside A-Frame’s tick() loop.'
+        a: 'Our custom orbit-motion and axial-spin components read a shared simulation multiplier and paused flag on every frame inside A-Frameâ€™s tick() loop.'
       },
       {
         q: 'Can I modify just one planet without changing the others?',
@@ -568,16 +568,16 @@ orbitTrack.setAttribute('radius-outer', newRadius + 0.04);`
         id: 'tink-modelling',
         label: '1. 3D Modelling Workflow',
         definition: 'Designing 3D objects externally (e.g., Tinkercad/Blender), exporting, and loading them into WebXR.',
-        why: 'Note: This app does not connect directly to Tinkercad servers—it demonstrates the standard export-then-import workflow.',
+        why: 'Note: This app does not connect directly to Tinkercad serversâ€”it demonstrates the standard export-then-import workflow.',
         whereUsed: 'The 4 local GLB models in the Model Viewer (House, Spaceship, Monument, Pavilion).',
         example: 'Switch between the four prebuilt GLB models and rotate or zoom around them.',
         visitorSummary: 'You design in a 3D editor like Tinkercad, export a GLB file, and load it into VR.',
         codeLang: 'Workflow',
         code: `Design in Tinkercad (external CAD)
-  → Export as .GLB / .GLTF
-  → Load with A-Frame gltf-model
-  → Adjust position, rotation & scale
-  → Explore in VR`
+  â†’ Export as .GLB / .GLTF
+  â†’ Load with A-Frame gltf-model
+  â†’ Adjust position, rotation & scale
+  â†’ Explore in VR`
       },
       {
         id: 'tink-combine',
@@ -638,7 +638,7 @@ viewerEl.addEventListener('model-loaded', () => {
       {
         id: 'tink-optimise',
         label: '6. Model Optimisation',
-        definition: 'Balancing polygon (triangle) count, texture size, and file size for smooth 60–90 FPS VR rendering.',
+        definition: 'Balancing polygon (triangle) count, texture size, and file size for smooth 60â€“90 FPS VR rendering.',
         why: 'Excessive polygons slow down mobile devices and cause motion discomfort in VR headsets.',
         whereUsed: 'The Low-Poly (4.9 KB) vs High-Poly (226 KB) side-by-side comparison pad.',
         example: 'Compare sphere-lowpoly.glb (~192 tris) with sphere-highpoly.glb (~12,288 tris) and inspect live stats.',
@@ -670,7 +670,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
         title: 'External Export vs In-App Modeling',
         highlightTarget: '#tink-workbench',
         script:
-          'To be completely transparent: our app does not connect live to Tinkercad’s servers. Instead, students design in Tinkercad, export a .GLB or .GLTF file, and upload it right here—or practice combining shapes in our built-in studio.',
+          'To be completely transparent: our app does not connect live to Tinkercadâ€™s servers. Instead, students design in Tinkercad, export a .GLB or .GLTF file, and upload it right hereâ€”or practice combining shapes in our built-in studio.',
         quick: 'Shows both external GLB/GLTF import and our built-in shape-combination editor.'
       },
       {
@@ -678,7 +678,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
         title: 'glTF 2.0 & A-Frame Model Loader',
         highlightTarget: '#tink-viewer-stage',
         script:
-          'We use A-Frame’s gltf-model component powered by Three.js GLTFLoader, along with browser File APIs (URL.createObjectURL) to load local .glb and .gltf files with validation and error handling.',
+          'We use A-Frameâ€™s gltf-model component powered by Three.js GLTFLoader, along with browser File APIs (URL.createObjectURL) to load local .glb and .gltf files with validation and error handling.',
         quick: 'Uses A-Frame gltf-model, Three.js GLTFLoader, and browser File APIs.'
       },
       {
@@ -702,7 +702,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
         title: 'Why Optimisation Matters in VR',
         highlightTarget: '#tink-opt-stage',
         script:
-          'Look at these two spheres on the optimisation pad. Both look round from a meter away, yet the purple one has over 12,000 triangles and is 45× larger in file size than the cyan one!',
+          'Look at these two spheres on the optimisation pad. Both look round from a meter away, yet the purple one has over 12,000 triangles and is 45Ã— larger in file size than the cyan one!',
         quick: 'Comparing our 4.9 KB low-poly sphere vs 226 KB high-poly sphere shows why triangle count matters.'
       },
       {
@@ -710,7 +710,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
         title: 'Answering Visitor Questions',
         highlightTarget: '#tink-viewer-stage',
         script:
-          'Visitors always ask why GLB is preferred over OBJ or STL. STL has no colour or materials, and OBJ splits textures into multiple files—whereas GLB puts geometry, colours, and textures into one file.',
+          'Visitors always ask why GLB is preferred over OBJ or STL. STL has no colour or materials, and OBJ splits textures into multiple filesâ€”whereas GLB puts geometry, colours, and textures into one file.',
         quick: 'GLB bundles geometry, materials, and colours into a single fast binary file.'
       },
       {
@@ -729,7 +729,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
       },
       {
         q: 'Is this app connected directly to my Tinkercad account?',
-        a: 'No. You export your finished design from Tinkercad as a .glb or .gltf file onto your device, and then upload that file into Station 3’s Model Importer. The built-in Shape Studio lets you practice combining primitives directly inside the app.'
+        a: 'No. You export your finished design from Tinkercad as a .glb or .gltf file onto your device, and then upload that file into Station 3â€™s Model Importer. The built-in Shape Studio lets you practice combining primitives directly inside the app.'
       },
       {
         q: 'What happens if someone uploads an invalid or non-3D file?',
@@ -741,7 +741,7 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
       },
       {
         q: 'How can students optimise a heavy Tinkercad model?',
-        a: 'Keep curve segment counts reasonable, remove hidden internal shapes, merge static parts, keep texture dimensions compact (e.g. 512×512), and export as binary .glb.'
+        a: 'Keep curve segment counts reasonable, remove hidden internal shapes, merge static parts, keep texture dimensions compact (e.g. 512Ã—512), and export as binary .glb.'
       }
     ]
   },
@@ -749,14 +749,14 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
   interaction: {
     id: 'interaction',
     number: '04',
-    name: 'Interactive 3D Workplane',
+    name: 'Interactive 3D Interaction Zone',
     subtitle: '3D Grid Placement, Animation Builder & Live A-Frame Code',
     accent: '#8b5cf6',
     previewImage: './assets/images/art-cyber-wave.png',
     description:
-      'Place shapes onto an X/Y/Z workplane, customize transforms, colours, and <a-text> labels, build custom animations, assign click/hover/gaze events, and edit live A-Frame markup.',
+      'Place shapes onto an X/Y/Z interaction zone, customize transforms, colours, and <a-text> labels, build custom animations, assign click/hover/gaze events, and edit live A-Frame markup.',
     skills: [
-      '3D Workplane & Axes',
+      '3D Interaction Zone & Axes',
       'Shape Placement',
       'Transform Controls (X,Y,Z)',
       'A-Frame Animation Builder',
@@ -765,14 +765,14 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
       'Gaze & VR Input',
       'Live A-Frame Markup Editing'
     ],
-    learningTitle: 'How Does the 3D Workplane & Animation System Work?',
+    learningTitle: 'How Does the 3D Interaction Zone & Animation System Work?',
     quickExplanation:
-      'Clicking or tapping the 3D grid uses a raycaster intersection point to place A-Frame primitives at (X, Y, Z). Our Workplane updates each entity’s transform, animation component, event rule, and live A-Frame HTML in sync.',
+      'Clicking or tapping the 3D grid uses a raycaster intersection point to place A-Frame primitives at (X, Y, Z). Our Interaction Zone updates each entityâ€™s transform, animation component, event rule, and live A-Frame HTML in sync.',
     skillsDetail: [
       {
         id: 'int-component',
-        label: '1. 3D Grid Placement & Workplane Axes',
-        definition: 'Raycasting pointer or gaze clicks onto a 10m×10m 3D grid marked with X (red), Y (green), and Z (blue) axes.',
+        label: '1. 3D Grid Placement & Interaction Zone Axes',
+        definition: 'Raycasting pointer or gaze clicks onto a 10mÃ—10m 3D grid marked with X (red), Y (green), and Z (blue) axes.',
         why: 'Clicking or previewing on a visible grid lets students position 3D objects naturally on desktop, touch, or VR.',
         whereUsed: 'The #wp-grid-plane floor and Confirm Placement tools in Station 4.',
         example: 'Pick a Sphere, tap anywhere on the grid (or use Preview & Confirm), and adjust its Placement Height.',
@@ -788,9 +788,9 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
         label: '2. Transforms, Colour Picker & <a-text> Labels',
         definition: 'Editing position, rotation, scale, material colour, and a child <a-text> floating label on any selected entity.',
         why: 'Every 3D object in A-Frame is defined by these core transform and visual attributes.',
-        whereUsed: 'Tab 1 (Workplane & Props) whenever an object is selected.',
+        whereUsed: 'Tab 1 (Interaction Zone & Props) whenever an object is selected.',
         example: 'Select any shape, pick a new colour, resize Scale X/Y/Z, and type a label like "Sensor Node".',
-        visitorSummary: 'Move, rotate, resize, recolour, and label any shape on the workplane in real time.',
+        visitorSummary: 'Move, rotate, resize, recolour, and label any shape in the interaction zone in real time.',
         codeLang: 'HTML / A-Frame',
         code: `<a-box id="wp-obj-1" position="0 0.5 -1.5" rotation="0 45 0" scale="1 1 1" color="#06b6d4">
   <a-text value="Sensor Node" position="0 1.05 0" align="center" color="#f8fafc"></a-text>
@@ -799,10 +799,10 @@ sphere-highpoly.glb -> ~12,288 triangles | 226.0 KB | 45x heavier`
       {
         id: 'int-builder',
         label: '3. Declarative A-Frame Animation Builder',
-        definition: 'Configuring A-Frame’s animation component: property, from, to, dur (ms), easing, loop, and dir.',
+        definition: 'Configuring A-Frameâ€™s animation component: property, from, to, dur (ms), easing, loop, and dir.',
         why: 'Declarative animations let students create spins, bounces, and pulses without writing frame-by-frame math.',
         whereUsed: 'Tab 2 (Animation & Events) with Play, Pause, Restart, Remove, and Presets.',
-        example: 'Spin a box 360° in 4000ms, then switch dir to "alternate" or toggle loop off.',
+        example: 'Spin a box 360Â° in 4000ms, then switch dir to "alternate" or toggle loop off.',
         visitorSummary: 'Build custom animations from scratch or load presets like Spinning Box, Bouncing Sphere, and Pulse.',
         codeLang: 'HTML / A-Frame',
         code: `<a-box id="wp-obj-2"
@@ -840,10 +840,10 @@ syncObjectEntity(selectedObj);`
     presentationSteps: [
       {
         phase: '1. Introduction',
-        title: 'Welcome to the Interactive 3D Workplane',
+        title: 'Welcome to the Interactive 3D Interaction Zone',
         highlightTarget: '#wp-workplane',
         script:
-          'Welcome to Station 4: Our Interactive 3D Workplane! Instead of a fixed demo, this station is a live A-Frame playground where anyone can place shapes, animate them, and edit their actual code.',
+          'Welcome to Station 4: Our Interactive 3D Interaction Zone! Instead of a fixed demo, this station is a live A-Frame playground where anyone can place shapes, animate them, and edit their actual code.',
         quick: 'Station 4 is a live 3D A-Frame playground for placing, animating, and coding shapes.'
       },
       {
@@ -851,7 +851,7 @@ syncObjectEntity(selectedObj);`
         title: '3D Grid, Axes & Selection Highlight',
         highlightTarget: '#wp-axis-y',
         script:
-          'In front of you is a 10-by-10 meter 3D workplane with colour-coded X (red), Y (green), and Z (blue) axes, a floating Event Monitor, and a 3D Confirm button for touch and VR users.',
+          'In front of you is a 10-by-10 meter 3D interaction zone with colour-coded X (red), Y (green), and Z (blue) axes, a floating Event Monitor, and a 3D Confirm button for touch and VR users.',
         quick: 'A 3D coordinate grid with X/Y/Z axes, selection ring, and touch/VR placement button.'
       },
       {
@@ -859,7 +859,7 @@ syncObjectEntity(selectedObj);`
         title: 'Tap to Place, Select & Transform',
         highlightTarget: '#wp-confirm-3d-btn',
         script:
-          'We pick a shape from the palette—box, sphere, cylinder, cone, or torus—tap the grid to place it, and then adjust its position, rotation, scale, colour, and <a-text> label without writing boilerplate.',
+          'We pick a shape from the paletteâ€”box, sphere, cylinder, cone, or torusâ€”tap the grid to place it, and then adjust its position, rotation, scale, colour, and <a-text> label without writing boilerplate.',
         quick: 'Pick a shape, tap the grid to place, and adjust transforms, colour, and labels.'
       },
       {
@@ -872,7 +872,7 @@ syncObjectEntity(selectedObj);`
       },
       {
         phase: '5. Skills Demonstrated',
-        title: 'Workplane, Animation & Event Skills',
+        title: 'Interaction Zone, Animation & Event Skills',
         highlightTarget: '#wp-objects-mount',
         script:
           'This station demonstrates 3D coordinates, primitive shapes, <a-text> labels, animation timing and easing, click/hover/gaze event handling, and live A-Frame markup editing.',
@@ -884,14 +884,14 @@ syncObjectEntity(selectedObj);`
         highlightTarget: '#wp-objects-mount',
         script:
           'Let us place a Cone and a Sphere on the grid, label one, open Animation & Events to apply the Spinning Box preset (360 degrees in 4000ms), and switch it to alternate or stop looping!',
-        quick: 'Place shapes, run a 4-second 360° spin animation, and toggle alternate/loop.'
+        quick: 'Place shapes, run a 4-second 360Â° spin animation, and toggle alternate/loop.'
       },
       {
         phase: '7. Technical Explanation',
         title: 'Two-Way Control & Code Sync',
         highlightTarget: '#int-event-box',
         script:
-          'Notice how moving any slider or adding an animation immediately updates Tab 3’s Live Code Editor—and editing that A-Frame HTML and pressing Apply Code updates the 3D object right back!',
+          'Notice how moving any slider or adding an animation immediately updates Tab 3â€™s Live Code Editorâ€”and editing that A-Frame HTML and pressing Apply Code updates the 3D object right back!',
         quick: 'Controls and Live Code Editor stay synchronized both ways with safe error checking.'
       },
       {
@@ -899,7 +899,7 @@ syncObjectEntity(selectedObj);`
         title: 'Desktop, Touch & VR Support',
         highlightTarget: '#wp-confirm-3d-btn',
         script:
-          'Visitors ask if a keyboard is required—no! Everything works with mouse or touch taps, sliders, and the 3D Confirm Place button, plus gaze-fuse selection and VR controller lasers.',
+          'Visitors ask if a keyboard is requiredâ€”no! Everything works with mouse or touch taps, sliders, and the 3D Confirm Place button, plus gaze-fuse selection and VR controller lasers.',
         quick: 'Works without a keyboard via touch, sliders, gaze-fuse ring, and VR controllers.'
       },
       {
@@ -914,11 +914,11 @@ syncObjectEntity(selectedObj);`
     faqs: [
       {
         q: 'How do I place a shape on the 3D grid without a keyboard?',
-        a: 'Choose a shape from the palette and click or tap anywhere on the grid—or switch to Preview & Confirm mode, adjust Height (Y), and click the Confirm Placement button (or the green 3D CONFIRM PLACE button).'
+        a: 'Choose a shape from the palette and click or tap anywhere on the gridâ€”or switch to Preview & Confirm mode, adjust Height (Y), and click the Confirm Placement button (or the green 3D CONFIRM PLACE button).'
       },
       {
         q: 'How does the Animation Builder work in A-Frame?',
-        a: 'It configures A-Frame’s built-in animation component with property (position, rotation, or scale), from/to X Y Z values, duration in ms, easing curve, loop toggle, and direction (normal, reverse, alternate).'
+        a: 'It configures A-Frameâ€™s built-in animation component with property (position, rotation, or scale), from/to X Y Z values, duration in ms, easing curve, loop toggle, and direction (normal, reverse, alternate).'
       },
       {
         q: 'What happens if I type invalid code in the Live Code Editor?',
